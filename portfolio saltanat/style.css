@@ -1,0 +1,32 @@
+{
+margin:0px;
+padding:0px;
+box-sizing:border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    background-color: white;
+    line-height: 1.6;
+}
+a{
+text-decoration: none;
+color: black;
+}
+header{
+background-color: black;
+color: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+} 
+
+
+
+
+
+
+
+
+
